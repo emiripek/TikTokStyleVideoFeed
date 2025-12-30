@@ -86,17 +86,19 @@ class TikTokStyleCell: UICollectionViewCell {
     }
     
     func configure(with item: Item) {
-        titleLabel.text = item.title
-        subtitleLabel.text = item.subtitle
-        
-        // Set background color based on iOS system color name
+        // Set background color as fallback while video loads
         if let color = UIColor.init(hex: item.colourName) {
             backgroundColorView.backgroundColor = color
         }
-        // 5 Added
-        if let url = Bundle.main.url(forResource: item.videoUrl, withExtension: "mp4") {
-            self.playerView?.playMedia(at: url)
+
+        // Validate URL before attempting to play
+        guard let url = URL(string: item.videoUrl) else {
+            print("⚠️ Invalid video URL: \(item.videoUrl)")
+            return
         }
+
+        // Start remote video playback
+        self.playerView?.playMedia(at: url)
     }
     
     func play() {

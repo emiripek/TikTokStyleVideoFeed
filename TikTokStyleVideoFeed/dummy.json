@@ -5,56 +5,56 @@
       "title": "Ocean Breeze",
       "subtitle": "Refreshing coastal inspiration",
       "colourName": "#40E0D0",
-      "videoUrl": "12871359_1080_1920_50fps"
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
     },
     {
       "id": 2,
       "title": "Sunset Glow",
       "subtitle": "Warm evening ambiance",
       "colourName": "#FF7F50",
-      "videoUrl": "12914362_1080_1920_30fps"
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
     },
     {
       "id": 3,
       "title": "Forest Path",
       "subtitle": "Natural woodland theme",
       "colourName": "#228B22",
-      "videoUrl": "13155351_1080_1920_60fps"
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
     },
     {
       "id": 4,
       "title": "Lavender Dreams",
       "subtitle": "Calming floral essence",
       "colourName": "#E6E6FA",
-      "videoUrl": "13658126_1080_1920_24fps"
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
     },
     {
       "id": 5,
       "title": "Golden Hour",
       "subtitle": "Warm sunlight moments",
       "colourName": "#FFBF00",
-      "videoUrl": "14594064_1080_1920_60fps"
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
     },
     {
       "id": 6,
       "title": "Midnight Sky",
       "subtitle": "Deep cosmic mystery",
       "colourName": "#000080",
-      "videoUrl": "14741575_1080_1920_24fps"
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
     },
     {
       "id": 7,
       "title": "Rose Garden",
       "subtitle": "Romantic floral beauty",
       "colourName": "#FF66CC",
-      "videoUrl": "14814851_1080_1920_30fps"
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4"
     },
     {
       "id": 8,
       "title": "Stone Gray",
       "subtitle": "Modern minimalist style",
       "colourName": "#36454F",
-      "videoUrl": "14832130_1080_1920_30fps"
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4"
     }
   ]
 }
